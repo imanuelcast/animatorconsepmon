@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANIMOTION - 12 Principles of Animation</title>
+  <meta name="description" content="Discover the art behind every great motion with Disney's 12 Principles of Animation. An educational showcase designed by Moon.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="navbar">
+    <div class="navbar-container">
+      <a href="#hero" class="logo">
+        <span class="logo-accent">ANI</span>MOTION
+      </a>
+      <nav class="nav-menu">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#principles" class="nav-link">Principles</a>
+        <a href="#featured" class="nav-link">Featured</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="badge">Discover the Magic</div>
+        <h1 class="hero-title">12 PRINCIPLES OF ANIMATION</h1>
+        <p class="hero-subtitle">The Art Behind Every Great Motion</p>
+        <p class="hero-desc">
+          Before CGI, computers, and digital rigging, traditional animators defined the physical rules that make drawings feel alive, weighted, and full of personality.
+        </p>
+        <div class="hero-actions">
+          <a href="#principles" class="btn btn-primary">Explore More</a>
+          <a href="#about" class="btn btn-secondary">Learn Story</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="assets/hero_character.png" alt="Animated Character Silhouette Concept" class="hero-character-img">
+          <div class="floating-card card-1">
+            <span class="dot-green"></span>
+            <span class="card-txt">Frame Rate: 24fps</span>
+          </div>
+          <div class="floating-card card-2">
+            <span class="dot-purple"></span>
+            <span class="card-txt">Keyframes: Dynamic</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator" aria-label="Scroll Down">
+      <span class="scroll-text">Scroll Down</span>
+      <div class="mouse-icon">
+        <span class="mouse-wheel"></span>
+      </div>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-image-frame">
+            <img src="assets/animator_workspace.png" alt="Animator Desk and Workspace" class="about-img">
+            <div class="frame-border-glow"></div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">Historical Legacy</div>
+          <h2 class="section-heading">What Are The 12 Principles?</h2>
+          <p class="about-paragraph">
+            Introduced by Disney animators <strong>Ollie Johnston</strong> and <strong>Frank Thomas</strong> in their 1981 landmark book, <em>"The Illusion of Life: Disney Animation"</em>, these principles are a set of rules designed to guide animators in creating realistic, expressive, and emotionally engaging motion.
+          </p>
+          <p class="about-paragraph">
+            Though originally developed for traditional, hand-drawn 2D cel animation, these guidelines remain fully relevant today. Whether you are working on modern 3D character rigs, cinematic CGI, video games, or even user interface motion design, these principles are the foundations of visual storytelling.
+          </p>
+          <div class="stat-boxes">
+            <div class="stat-box">
+              <div class="stat-num">12</div>
+              <div class="stat-label">Core Rules</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">1981</div>
+              <div class="stat-label">Book Published</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">2D/3D</div>
+              <div class="stat-label">Applicable</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles Section -->
+  <section id="principles" class="principles-section">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag center">Core Framework</div>
+        <h2 class="section-heading center">Explore The Principles</h2>
+        <p class="section-subheading">
+          Hover over each card to explore the core guidelines that bring frozen drawings into organic, living motions.
+        </p>
+      </div>
+
+      <div class="principles-grid">
+        <!-- 01. Squash & Stretch -->
+        <div class="principle-card card-purple">
+          <div class="card-header-info">
+            <span class="principle-number">01</span>
+            <div class="principle-icon">
+              <!-- Squash & Stretch Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <ellipse cx="12" cy="16" rx="9" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <ellipse cx="12" cy="7" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2,2"/>
+                <path d="M12 2 L12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Squash & Stretch</h3>
+          <p class="principle-short-desc">Gives the illusion of weight and flexibility to moving objects.</p>
+          <div class="card-expand-content">
+            <p>By flattening and stretching a volume during impact or acceleration, this principle simulates organic elastic materials. The total volume must remain constant.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 02. Anticipation -->
+        <div class="principle-card card-blue">
+          <div class="card-header-info">
+            <span class="principle-number">02</span>
+            <div class="principle-icon">
+              <!-- Anticipation Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M2 17 C 8 7, 16 7, 22 17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M2 17 L8 12 M2 17 L7 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="20" cy="10" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Anticipation</h3>
+          <p class="principle-short-desc">Prepares the audience for a major action the character is about to perform.</p>
+          <div class="card-expand-content">
+            <p>Before a character jumps, they must crouch down first. This backward movement signals the audience's eyes to focus on where the action will happen.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 03. Staging -->
+        <div class="principle-card card-green">
+          <div class="card-header-info">
+            <span class="principle-number">03</span>
+            <div class="principle-icon">
+              <!-- Staging Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M12 2 L3 20 L21 20 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+                <line x1="12" y1="2" x2="12" y2="10" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Staging</h3>
+          <p class="principle-short-desc">Directs the audience's attention to the most important element in the scene.</p>
+          <div class="card-expand-content">
+            <p>Through placement, lighting, cameras, and poses, animators ensure that only one clear action is read at a time, avoiding visual confusion.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 04. Straight Ahead & Pose to Pose -->
+        <div class="principle-card card-orange">
+          <div class="card-header-info">
+            <span class="principle-number">04</span>
+            <div class="principle-icon">
+              <!-- Straight Ahead Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <rect x="2" y="4" width="6" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+                <rect x="9" y="4" width="6" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+                <rect x="16" y="4" width="6" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M5 12 L19 12" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2,2"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Straight Ahead & Pose</h3>
+          <p class="principle-short-desc">Two different workflows: frame-by-frame vs. keyframes first.</p>
+          <div class="card-expand-content">
+            <p>Straight ahead (drawing scene sequentially) creates fluid, unpredictable movement like fire. Pose-to-pose (drawing keyframes first) allows tight structural control.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 05. Follow Through & Overlapping -->
+        <div class="principle-card card-pink">
+          <div class="card-header-info">
+            <span class="principle-number">05</span>
+            <div class="principle-icon">
+              <!-- Follow Through Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M2 12 C8 18, 12 6, 22 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="2" cy="12" r="3" fill="currentColor"/>
+                <path d="M12 9 C14 13, 16 13, 18 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Follow Through</h3>
+          <p class="principle-short-desc">Unattached elements continue moving after the main body stops.</p>
+          <div class="card-expand-content">
+            <p>Hair, capes, and tails do not stop instantly with the character. They lag behind, moving at different rates (overlapping action) to add realism.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 06. Slow In & Slow Out -->
+        <div class="principle-card card-purple">
+          <div class="card-header-info">
+            <span class="principle-number">06</span>
+            <div class="principle-icon">
+              <!-- Slow In Slow Out Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="3" cy="12" r="2" fill="currentColor"/>
+                <circle cx="7" cy="12" r="2.5" fill="currentColor"/>
+                <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                <circle cx="17" cy="12" r="2.5" fill="currentColor"/>
+                <circle cx="21" cy="12" r="2" fill="currentColor"/>
+                <path d="M3 16 L21 16" stroke="currentColor" stroke-width="1" stroke-dasharray="2,2"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Slow In & Slow Out</h3>
+          <p class="principle-short-desc">Simulates natural physics of acceleration and deceleration.</p>
+          <div class="card-expand-content">
+            <p>Objects require time to speed up and slow down. Placing more frames near the start and end of a movement creates a natural easing curve.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 07. Arcs -->
+        <div class="principle-card card-blue">
+          <div class="card-header-info">
+            <span class="principle-number">07</span>
+            <div class="principle-icon">
+              <!-- Arcs Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M3 21 A 18 18 0 0 1 21 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="3" cy="21" r="3" fill="currentColor"/>
+                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                <circle cx="21" cy="3" r="3" fill="currentColor"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Arcs</h3>
+          <p class="principle-short-desc">Organic movements follow curved pathways rather than straight lines.</p>
+          <div class="card-expand-content">
+            <p>From a swinging arm to a turning head, living organisms move in arcs. Straight-line movements appear mechanical, stiff, and unnatural.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 08. Secondary Action -->
+        <div class="principle-card card-green">
+          <div class="card-header-info">
+            <span class="principle-number">08</span>
+            <div class="principle-icon">
+              <!-- Secondary Action Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M18 6 L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="22" cy="4" r="1.5" fill="currentColor"/>
+                <path d="M6 18 L2 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="2" cy="20" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Secondary Action</h3>
+          <p class="principle-short-desc">Adding minor actions that support and enrich the main action.</p>
+          <div class="card-expand-content">
+            <p>If a character is walking (main action), whistling or wiping sweat from their forehead is a secondary action that adds depth and personality.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 09. Timing -->
+        <div class="principle-card card-orange">
+          <div class="card-header-info">
+            <span class="principle-number">09</span>
+            <div class="principle-icon">
+              <!-- Timing Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 6 L12 12 L16 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Timing</h3>
+          <p class="principle-short-desc">The spacing of frames determines speed and weight.</p>
+          <div class="card-expand-content">
+            <p>Timing refers to the number of frames. Fewer frames speed up actions (making items feel light); more frames slow them down (making items feel heavy).</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 10. Exaggeration -->
+        <div class="principle-card card-pink">
+          <div class="card-header-info">
+            <span class="principle-number">10</span>
+            <div class="principle-icon">
+              <!-- Exaggeration Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M12 2 L14 8 L20 6 L17 12 L22 14 L16 16 L18 22 L12 18 L6 22 L8 16 L2 14 L7 12 L4 6 L10 8 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Exaggeration</h3>
+          <p class="principle-short-desc">Pushing movements and expressions beyond reality for impact.</p>
+          <div class="card-expand-content">
+            <p>Pure realism can look boring or invisible. Exaggerating expressions, poses, and impacts makes the emotional intent instantly readable.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 11. Solid Drawing -->
+        <div class="principle-card card-purple">
+          <div class="card-header-info">
+            <span class="principle-number">11</span>
+            <div class="principle-icon">
+              <!-- Solid Drawing Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <rect x="3" y="3" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"/>
+                <rect x="9" y="9" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2,2"/>
+                <line x1="3" y1="3" x2="9" y2="9" stroke="currentColor" stroke-width="2"/>
+                <line x1="15" y1="3" x2="21" y2="9" stroke="currentColor" stroke-width="2" stroke-dasharray="2,2"/>
+                <line x1="3" y1="15" x2="9" y2="21" stroke="currentColor" stroke-width="2"/>
+                <line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-dasharray="2,2"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Solid Drawing</h3>
+          <p class="principle-short-desc">Giving drawings a three-dimensional form, volume, and balance.</p>
+          <div class="card-expand-content">
+            <p>Animators must understand 3D space, weight, volume, and balance, ensuring their 2D illustrations have depth and do not look flat or misshapen.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- 12. Appeal -->
+        <div class="principle-card card-blue">
+          <div class="card-header-info">
+            <span class="principle-number">12</span>
+            <div class="principle-icon">
+              <!-- Appeal Icon -->
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <path d="M12 2 Q15 9, 22 12 Q15 15, 12 22 Q9 15, 2 12 Q9 9, 12 2 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="6" cy="6" r="1.5" fill="currentColor"/>
+                <circle cx="18" cy="18" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+          </div>
+          <h3 class="principle-name">Appeal</h3>
+          <p class="principle-short-desc">Creating characters with charismatic design and strong personality.</p>
+          <div class="card-expand-content">
+            <p>Characters need a dynamic design that hooks the audience's interest. This is achieved through clear silhouettes, varied proportions, and appealing shapes.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Section (Principle of the Month) -->
+  <section id="featured" class="featured-section">
+    <div class="section-container">
+      <div class="featured-badge">Featured Core Principle</div>
+      <h2 class="featured-main-title">PRINCIPLE OF THE MONTH</h2>
+      <div class="featured-grid">
+        <div class="featured-content">
+          <h3 class="featured-title">SQUASH & STRETCH</h3>
+          <p class="featured-subtitle">The foundation of organic motion</p>
+          
+          <p class="featured-text">
+            Considered the most important of the 12 principles, <strong>Squash and Stretch</strong> removes stiffness from animations. When a living body moves, its muscles contract and expand. This principle simulates that elasticity.
+          </p>
+          
+          <div class="key-rules-list">
+            <div class="rule-item">
+              <span class="rule-icon">✓</span>
+              <div>
+                <strong>Conservation of Volume:</strong> If an object stretches vertically, it must shrink proportionally in width. The overall volume must never change, otherwise the object appears to grow or shrink magically.
+              </div>
+            </div>
+            <div class="rule-item">
+              <span class="rule-icon">✓</span>
+              <div>
+                <strong>Velocity Correlation:</strong> The amount of stretch or squash corresponds directly to speed. Faster movement generates a longer stretch; sudden impacts generate a wider squash.
+              </div>
+            </div>
+          </div>
+
+          <div class="application-tags">
+            <span class="tag-pill">Bouncing Balls</span>
+            <span class="tag-pill">Face Expressions</span>
+            <span class="tag-pill">Impact Landings</span>
+            <span class="tag-pill">Character Jumps</span>
+          </div>
+        </div>
+        <div class="featured-visual">
+          <div class="demo-image-frame">
+            <img src="assets/squash_stretch_demo.png" alt="Squash & Stretch Bouncing Ball Infographic" class="demo-img">
+            <div class="glow-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <a href="#hero" class="footer-logo"><span class="logo-accent">ANI</span>MOTION</a>
+        <p class="footer-credit">Created by Moon — Animation Student</p>
+      </div>
+      <div class="footer-right">
+        <p class="footer-tagline">"Bringing lines of art to live motion."</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Github">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Dribbble">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.49-11.05 1-11.6 8.56"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
